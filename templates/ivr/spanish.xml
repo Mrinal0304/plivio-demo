@@ -1,0 +1,8 @@
+<Response>
+    <GetDigits action="/ivr/spanish/handle" method="POST" timeout="7" numDigits="1">
+        <Speak language="es-ES">
+            Presione uno para escuchar un mensaje.
+            Presione dos para hablar con un agente.
+        </Speak>
+    </GetDigits>
+</Response>

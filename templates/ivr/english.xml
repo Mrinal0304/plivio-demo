@@ -1,0 +1,9 @@
+<Response>
+    <GetDigits action="/ivr/english/handle" method="POST" timeout="7" numDigits="1">
+        <Speak>
+            Press 1 to hear a message.
+            Press 2 to talk to an associate.
+        </Speak>
+    </GetDigits>
+    <Speak>No input received.</Speak>
+</Response>

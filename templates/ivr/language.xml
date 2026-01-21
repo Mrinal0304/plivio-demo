@@ -1,0 +1,9 @@
+<Response>
+    <GetDigits action="/ivr/language/handle" method="POST" timeout="7" numDigits="1">
+        <Speak language="en-US">
+            Press 1 for English.
+            Press 2 for Spanish.
+        </Speak>
+    </GetDigits>
+    <Speak>No input received. Goodbye.</Speak>
+</Response>
